@@ -1,2 +1,2 @@
-"Welcome to the demo project"
-"This is my first GitHub practical exercise"
+echo"Welcome to the demo project"
+echo "This is my first GitHub practical exercise"
